@@ -52,7 +52,7 @@ const Landing = () => {
             <div className="w-8 h-8 bg-gradient-primary rounded-lg flex items-center justify-center">
               <Leaf className="w-5 h-5 text-white" />
             </div>
-            <span className="font-semibold text-xl">BiogasHub</span>
+            <span className="font-semibold text-xl">Methane</span>
           </div>
           <div className="flex items-center gap-3">
             <Button variant="outline" onClick={() => navigate('/auth')}>
@@ -68,10 +68,10 @@ const Landing = () => {
       {/* Hero Section */}
       <section className={`py-20 px-4 ${isLoaded ? 'animate-fade-in' : 'opacity-0'}`}>
         <div className="container mx-auto text-center">
-          <Badge variant="secondary" className="mb-6">
+          {/* <Badge variant="secondary" className="mb-6">
             <Globe className="w-3 h-3 mr-1" />
             Powered by Lydatron & Repp Integration
-          </Badge>
+          </Badge> */}
           
           <h1 className="text-5xl lg:text-7xl font-bold mb-6 bg-gradient-hero bg-clip-text text-transparent">
             Sustainable Energy
@@ -139,7 +139,11 @@ const Landing = () => {
       {/* Footer */}
       <footer className="border-t py-8 px-4 bg-card">
         <div className="container mx-auto text-center text-muted-foreground">
-          <p>&copy; 2024 BiogasHub Platform. Built with sustainability in mind.</p>
+          <p>&copy; 2025 BiogasHub. Built with sustainability in mind.</p> 
+          <Badge variant="secondary" className="mb-6">
+            <Globe className="w-3 h-3 mr-1" />
+            Powered by Lydatron | Neza
+          </Badge>
         </div>
       </footer>
     </div>
